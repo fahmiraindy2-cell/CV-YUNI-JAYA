@@ -4,8 +4,6 @@ name: Build CV Yuni Jaya APK
 on:
   workflow_dispatch:
   push:
-    paths:
-      - 'CV_Yuni_Jaya_v2_Source.zip'
 
 jobs:
   build:
