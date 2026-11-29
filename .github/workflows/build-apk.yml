@@ -32,7 +32,7 @@ jobs:
 
       - name: Extract Android source
         run: |
-          unzip -q CV_Yuni_Jaya_Full_Redesign_Source.zip -d source
+          unzip -q CV_Yuni_Jaya_Full_Functional_Repair_v2_2_2_Source.zip -d source
       - name: Check source folder
         run: |
           ls -la source
