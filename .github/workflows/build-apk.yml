@@ -19,16 +19,26 @@ jobs:
           distribution: temurin
           java-version: '17'
 
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: '8.9'
 
-      - name: Extract Android source ZIP
-         run: unzip -q CV_Yuni_Jaya_v2_1_Stable_Source.zip -d source
+      - name: Extract Android source
+        run: |
+          unzip -q CV_Yuni_Jaya_v2_1_Stable_Source.zip -d source
 
-      - name: Build debug APK
-         run: gradle -p source/CV_Yuni_Jaya assembleDebug
+      - name: Check source folder
+        run: |
+          ls -la source
+          find source -name build.gradle -o -name build.gradle.kts
+
+      - name: Build APK
+        run: |
+          gradle -p source/CV_Yuni_Jaya assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
