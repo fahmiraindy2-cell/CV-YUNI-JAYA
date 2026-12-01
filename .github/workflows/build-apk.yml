@@ -46,7 +46,6 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: CV-Yuni-Jaya-2.2.5-APK
-          path: source/app/build/outputs/apk/debug/app-debug.apk
-          if-no-files-found: error
+          name: CV-Yuni-Jaya-APK
+          path: CV_Yuni_Jaya/app/build/outputs/apk/debug/app-debug.apk
           
