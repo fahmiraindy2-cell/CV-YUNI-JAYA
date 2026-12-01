@@ -38,7 +38,7 @@ jobs:
         run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
 
       - name: Extract Android source
-        run: unzip -q CV_Yuni_Jaya_2.4.8_Strict_Integer_Release_Source.zip
+        run: unzip -q CV_Yuni_Jaya_2_4_9_New_UI_Source.zip
 
       - name: Build debug APK
         run: gradle --no-daemon -p CV_Yuni_Jaya assembleDebug
