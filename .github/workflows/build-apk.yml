@@ -38,7 +38,7 @@ jobs:
         run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
 
       - name: Extract Android source
-        run: unzip -q CV_Yuni_Jaya_2.4.3_Photo_AutoCart_Source.zip
+        run: unzip -q CV_Yuni_Jaya_2.4.4_Fixed_Source.zip
 
       - name: Build debug APK
         run: gradle --no-daemon -p CV_Yuni_Jaya assembleDebug
