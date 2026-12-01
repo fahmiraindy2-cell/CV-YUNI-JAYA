@@ -41,7 +41,7 @@ jobs:
         run: unzip -q CV_Yuni_Jaya_v2_2_5_Phase1_Premium_Modern_Source.zip
 
       - name: Build debug APK
-        run: gradle --no-daemon -p source assembleDebug
+        run: gradle --no-daemon -p CV_Yuni_Jaya assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
